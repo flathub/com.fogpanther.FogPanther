@@ -36,14 +36,14 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://www.fogpanther.com/releases/fogpanther-0.9.0-1-x86_64.tar.xz",
-                    "sha256": "9386ef7e93ba061dc600a8d4d2e1f33a9d26d38ede1297f2e4d3b760b7c366dc",
+                    "url": "https://www.fogpanther.com/releases/fogpanther-0.9.1-1-x86_64.tar.xz",
+                    "sha256": "e6ea06bee718d420ad5a96e2d440a1ace4d45ed39f7789a4fdb637ebf80ba122",
                     "only-arches": ["x86_64"]
                 },
                 {
                     "type": "archive",
-                    "url": "https://www.fogpanther.com/releases/fogpanther-0.9.0-1-aarch64.tar.xz",
-                    "sha256": "43ed21c6f440ed2a60e874d37765f0f91400d466801531a714adbc8a27ac00a2",
+                    "url": "https://www.fogpanther.com/releases/fogpanther-0.9.1-1-aarch64.tar.xz",
+                    "sha256": "78f469ba32c793d57df492686d74f5f2fbdabd6eb69fc019383e874b4581a7dc",
                     "only-arches": ["aarch64"]
                 }
             ]
